@@ -1,6 +1,6 @@
 # atilla-seo-experiment
 
-Persoonlijk, humoristisch SEO-/GEO-experiment van Atilla Kilicarslan: 9 statische pagina's op Cloudflare Pages.
+Persoonlijk, humoristisch SEO-/GEO-experiment van Atilla Kilicarslan: 12 statische pagina's op Cloudflare Pages.
 
 ## Infrastructuur
 - Hosting: Cloudflare Pages (gratis), project `atilla-seo-experiment`, gekoppeld aan deze repository.

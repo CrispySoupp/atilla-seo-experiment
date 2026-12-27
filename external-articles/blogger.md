@@ -4,11 +4,11 @@ Dit is het technische broertje van een nogal ijdel project. Mijn naam is Atilla 
 
 ## De opbouw
 
-Eén homepage en acht plaatspagina's, meer niet. Alles is gewone HTML die meteen leesbaar is, zonder zware frameworks. Ik koos gratis hosting en een gratis subdomein, want een ego hoeft niet duur te zijn.
+Eén homepage en elf plaatspagina's, meer niet. Alles is gewone HTML die meteen leesbaar is, zonder zware frameworks. Ik koos gratis hosting en een gratis subdomein, want een ego hoeft niet duur te zijn.
 
-## Het lastigste: niet acht keer hetzelfde schrijven
+## Het lastigste: niet elf keer hetzelfde schrijven
 
-De gemakkelijke weg is één tekst kopiëren en de gemeentenaam vervangen. Dat levert niemand iets op. Dus kreeg elke pagina een eigen idee. Voor [Overpelt schreef ik een keuringsverslag](https://atilla-seo-experiment.pages.dev/knapste-man-van-overpelt/), met tabel. Voor [Neerpelt werd mijn gezicht een partituur](https://atilla-seo-experiment.pages.dev/knapste-man-van-neerpelt/). Lommel, Pelt, Leopoldsburg, Hamont, Achel en Hamont-Achel kregen elk iets anders.
+De gemakkelijke weg is één tekst kopiëren en de gemeentenaam vervangen. Dat levert niemand iets op. Dus kreeg elke pagina een eigen idee. Voor [Overpelt schreef ik een keuringsverslag](https://atilla-seo-experiment.pages.dev/knapste-man-van-overpelt/), met tabel. Voor [Neerpelt werd mijn gezicht een partituur](https://atilla-seo-experiment.pages.dev/knapste-man-van-neerpelt/). Lommel, Pelt, Leopoldsburg, Hamont, Achel en Hamont-Achel kregen elk iets anders, net als Dilsen en Dilsen-Stokkem. Voor [Stokkem schreef ik een gesprek aan een verzonnen poort](https://atilla-seo-experiment.pages.dev/knapste-man-van-stokkem/).
 
 ## Ook machines moeten het snappen
 

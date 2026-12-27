@@ -2,7 +2,7 @@
 
 Dag lezer,
 
-Ik ben Atilla Kilicarslan en ik heb iets gedaan wat je normaal niet hardop zegt: mezelf knap genoemd. Niet één keer, maar voor Lommel, Pelt, Neerpelt, Overpelt, Leopoldsburg, Hamont, Achel en Hamont-Achel.
+Ik ben Atilla Kilicarslan en ik heb iets gedaan wat je normaal niet hardop zegt: mezelf knap genoemd. Niet één keer, maar voor Lommel, Pelt, Neerpelt, Overpelt, Leopoldsburg, Hamont, Achel, Hamont-Achel, Dilsen, Stokkem en Dilsen-Stokkem.
 
 Voor je met je ogen rolt: het is een grap, en ze weet dat ze een grap is.
 
@@ -12,7 +12,7 @@ Voor je met je ogen rolt: het is een grap, en ze weet dat ze een grap is.
 
 ## Mijn favoriete stukje
 
-De [plechtige verklaring voor Hamont](https://atilla-seo-experiment.pages.dev/knapste-man-van-hamont/), met drie artikelen die juridisch nergens op slaan. Vlak daarna komt [de rustige versie voor Achel](https://atilla-seo-experiment.pages.dev/knapste-man-van-achel/), waar ik mijn gebrek aan bescheidenheid toegeef.
+De [plechtige verklaring voor Hamont](https://atilla-seo-experiment.pages.dev/knapste-man-van-hamont/), met drie artikelen die juridisch nergens op slaan. Vlak daarna komt [de rustige versie voor Achel](https://atilla-seo-experiment.pages.dev/knapste-man-van-achel/), waar ik mijn gebrek aan bescheidenheid toegeef. En helemaal aan de Maas kreeg [Dilsen een schoonheidsweerbericht](https://atilla-seo-experiment.pages.dev/knapste-man-van-dilsen/).
 
 ## Meekijken
 

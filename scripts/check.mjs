@@ -11,11 +11,11 @@ const errors = [];
 const ok = (cond, msg) => { if (!cond) errors.push(msg); };
 const read = (f) => readFileSync(join(dist, f), 'utf8');
 const file = (path) => (path.endsWith('/') ? path + 'index.html' : path).slice(1);
-const towns = ['lommel', 'pelt', 'neerpelt', 'overpelt', 'leopoldsburg', 'hamont', 'achel', 'hamont-achel'];
+const towns = ['lommel', 'pelt', 'neerpelt', 'overpelt', 'leopoldsburg', 'hamont', 'achel', 'hamont-achel', 'dilsen', 'stokkem', 'dilsen-stokkem'];
 const paths = ['/', ...towns.map((t) => `/knapste-man-van-${t}/`)];
 
 const html = readdirSync(dist, { recursive: true }).filter((f) => f.endsWith('.html'));
-ok(html.length === 10, `verwacht 9 pagina's + 404, gevonden ${html.length}`);
+ok(html.length === 13, `verwacht 12 pagina's + 404, gevonden ${html.length}`);
 
 const seen = { title: new Set(), description: new Set(), h1: new Set() };
 for (const p of paths) {
@@ -51,7 +51,7 @@ for (const f of html) {
 for (const p of paths.slice(1)) ok(read('index.html').includes(`href="${p}"`), `home mist link naar ${p}`);
 
 const locs = [...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
-ok(locs.join() === paths.map((p) => SITE_URL + p).join(), 'sitemap komt niet overeen met de 9 pagina\'s');
+ok(locs.join() === paths.map((p) => SITE_URL + p).join(), 'sitemap komt niet overeen met de 12 pagina\'s');
 ok(read('robots.txt').includes(`Sitemap: ${SITE_URL}/sitemap.xml`), 'robots.txt: sitemapverwijzing fout');
 
 for (const name of ['medium', 'blogger', 'substack']) {

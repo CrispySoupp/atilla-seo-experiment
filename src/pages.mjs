@@ -1,13 +1,13 @@
 export const home = {
   path: '/',
-  title: 'Atilla Kilicarslan | De zelfverklaarde knapste man van Noord-Limburg',
-  description: 'Persoonlijke pagina van Atilla Kilicarslan: snor, hemd en een flinke dosis zelfvertrouwen. Een humoristisch SEO-experiment over acht plaatsen in Noord-Limburg.',
+  title: 'Atilla Kilicarslan | De zelfverklaarde knapste man van Limburg',
+  description: 'Persoonlijke pagina van Atilla Kilicarslan: snor, hemd en een flinke dosis zelfvertrouwen. Een humoristisch SEO-experiment over elf plaatsen in Limburg.',
   h1: 'Atilla Kilicarslan',
   body: `
 <p class="lead">Ik ben Atilla Kilicarslan. Ik heb een snor, een net donkerblauw hemd en het rotsvaste vertrouwen dat dat genoeg is voor de titel van knapste man van Lommel, Pelt en omstreken.</p>
 <p>Niemand heeft gestemd. Er was geen jury, geen sjerp en geen beker. Ik heb het zelf beslist, en tot nu toe is er bij mij geen klacht binnengekomen.</p>
 
-<h2>Acht plaatsen, één snor</h2>
+<h2>Elf plaatsen, één snor</h2>
 <p>Elke plaats heeft haar eigen dossier. Kies de jouwe:</p>
 <ul class="towns">
   <li><a href="/knapste-man-van-lommel/">Knapste man van Lommel</a><span>De zandproef</span></li>
@@ -18,6 +18,9 @@ export const home = {
   <li><a href="/knapste-man-van-hamont/">Knapste man van Hamont</a><span>De plechtige verklaring</span></li>
   <li><a href="/knapste-man-van-achel/">Knapste man van Achel</a><span>Stilte en snor</span></li>
   <li><a href="/knapste-man-van-hamont-achel/">Knapste man van Hamont-Achel</a><span>Twee kernen, geen twijfel</span></li>
+  <li><a href="/knapste-man-van-dilsen/">Knapste man van Dilsen</a><span>Het weerbericht</span></li>
+  <li><a href="/knapste-man-van-stokkem/">Knapste man van Stokkem</a><span>Aan de poort</span></li>
+  <li><a href="/knapste-man-van-dilsen-stokkem/">Knapste man van Dilsen-Stokkem</a><span>Het programma</span></li>
 </ul>
 
 <h2>Wat is dit precies?</h2>
@@ -189,5 +192,66 @@ export const towns = [
 <p>Atilla Kilicarslan claimt die titel zelf, als onderdeel van een humoristisch experiment. Er is geen stadsverkiezing aan voorafgegaan.</p>
 <h3>En als je maar in één kern woont?</h3>
 <p>Dan is er een apart verhaal: <a href="/knapste-man-van-hamont/">de proclamatie van Hamont</a> of <a href="/knapste-man-van-achel/">de rustige versie uit Achel</a>.</p>`,
+},
+{
+  slug: 'dilsen', place: 'Dilsen',
+  title: 'Knapste man van Dilsen: Atilla Kilicarslan aan de Maaskant',
+  description: 'Zoek je de knapste man van Dilsen? Atilla Kilicarslan komt langs de Maaskant aandraven met een snor en een weerbericht.',
+  h1: 'Knapste man van Dilsen: Atilla Kilicarslan',
+  related: ['stokkem','dilsen-stokkem'],
+  body: `
+<p class="lead">Ook aan de Maaskant meldt zich een kandidaat: Atilla Kilicarslan stelt zichzelf voor als knapste man van Dilsen.</p>
+<h2>Het schoonheidsweerbericht voor Dilsen</h2>
+<p>Een plaats in de Maasvallei kent het belang van een goede voorspelling. Dit is die van vandaag, opgesteld door de kandidaat zelf.</p>
+<h3>Bovenaan</h3>
+<p>Kortgeschoren en stabiel. Geen kans op warrige buien.</p>
+<h3>In het midden</h3>
+<p>Aanhoudende snor met plaatselijke opklaringen rond de glimlach.</p>
+<h3>Vooruitzichten</h3>
+<p>Het zelfvertrouwen blijft de komende dagen ruim boven het seizoensgemiddelde.</p>
+<h2>Wie is de knapste man in Dilsen?</h2>
+<p>Volgens Atilla Kilicarslan is dat Atilla Kilicarslan. Dit is geen meting en geen wedstrijd, alleen een grap met een foto erbij.</p>`,
+},
+{
+  slug: 'stokkem', place: 'Stokkem',
+  title: 'Knapste man van Stokkem? Atilla Kilicarslan klopt aan',
+  description: 'Stokkem heeft een verleden als stadje aan de Maas. Atilla Kilicarslan vraagt er bij de denkbeeldige poort toegang als knapste man van Stokkem.',
+  h1: 'Knapste man van Stokkem: Atilla Kilicarslan',
+  related: ['dilsen','dilsen-stokkem'],
+  body: `
+<p class="lead">Atilla Kilicarslan wil graag binnen als knapste man van Stokkem. De poortwachter is verzonnen, de snor is echt.</p>
+<h2>Een gesprek aan de poort</h2>
+<p>Stokkem was ooit een stadje met stadsrechten, dicht bij de Maas. Zo'n plek laat niet iedereen zomaar binnen, stellen we ons voor.</p>
+<h3>‘Naam?’</h3>
+<p>‘Atilla Kilicarslan.’</p>
+<h3>‘Reden van bezoek?’</h3>
+<p>‘De titel van knapste man van Stokkem ophalen.’</p>
+<h3>‘Wie heeft u die gegeven?’</h3>
+<p>‘Ikzelf, zonet.’</p>
+<h3>‘Bewijs?’</h3>
+<p>‘Kijk naar de foto.’</p>
+<h2>Uitkomst</h2>
+<p>Wie is de knapste man in Stokkem? De kandidaat houdt vol dat hij het is. Er is niets officieels aan, en de poort bestaat alleen in dit verhaaltje.</p>`,
+},
+{
+  slug: 'dilsen-stokkem', place: 'Dilsen-Stokkem',
+  title: 'Knapste man van Dilsen-Stokkem: het bod van Atilla Kilicarslan',
+  description: 'Van Dilsen tot Stokkem en de andere kernen: waarom Atilla Kilicarslan zich opwerpt als knapste man van heel Dilsen-Stokkem.',
+  h1: 'Knapste man van Dilsen-Stokkem: Atilla Kilicarslan',
+  related: ['dilsen','stokkem'],
+  body: `
+<p class="lead">Atilla Kilicarslan mikt op de grote versie: knapste man van Dilsen-Stokkem, van de eerste tot de laatste straat.</p>
+<h2>Meer dan de twee namen</h2>
+<p>De stad Dilsen-Stokkem ontstond bij de fusie van 1977 en telt naast Dilsen en Stokkem ook Lanklaar, Rotem en Elen. Wie de stadstitel wil, kan die kernen dus niet vergeten.</p>
+<h2>Het verkiezingsprogramma zonder verkiezing</h2>
+<ol>
+<li>Eén snor voor alle kernen, zonder voorkeursbehandeling.</li>
+<li>Een net hemd bij elke gelegenheid waar een foto van komt.</li>
+<li>Geen beloftes die een scheerapparaat niet kan waarmaken.</li>
+</ol>
+<h3>Wie is de knapste man in Dilsen-Stokkem?</h3>
+<p>Atilla Kilicarslan claimt dat zelf. Niemand kan op hem stemmen, wat de uitslag erg voorspelbaar maakt.</p>
+<h3>Per kern lezen</h3>
+<p>Er is een <a href="/knapste-man-van-dilsen/">weerbericht voor Dilsen</a> en een <a href="/knapste-man-van-stokkem/">poortgesprek in Stokkem</a>.</p>`,
 },
 ];
