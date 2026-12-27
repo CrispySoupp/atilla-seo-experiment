@@ -2,7 +2,7 @@
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE_URL } from '../src/site.config.mjs';
+import { SITE_URL, PERSON_DESCRIPTION } from '../src/site.config.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -38,6 +38,7 @@ for (const p of paths) {
   try {
     const graph = JSON.parse(s.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1])['@graph'];
     ok(graph.some((n) => n['@type'] === 'Person' && n['@id'] === `${SITE_URL}/#atilla-kilicarslan`), `${p}: Person-entity fout`);
+    ok(graph.some((n) => n.description === PERSON_DESCRIPTION) && s.includes(`<p>${PERSON_DESCRIPTION}</p>`), `${p}: persoonsbeschrijving niet zichtbaar of niet in JSON-LD`);
   } catch (e) { errors.push(`${p}: JSON-LD ongeldig (${e.message})`); }
 }
 

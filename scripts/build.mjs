@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync, readFileSync, rmSync, cpSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE_URL, NAME, GOOGLE_VERIFICATION, BING_VERIFICATION, LASTMOD } from '../src/site.config.mjs';
+import { SITE_URL, NAME, GOOGLE_VERIFICATION, BING_VERIFICATION, LASTMOD, PERSON_DESCRIPTION } from '../src/site.config.mjs';
 import { home, towns } from '../src/pages.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -20,7 +20,7 @@ const bySlug = Object.fromEntries(towns.map((t) => [t.slug, t]));
 function jsonld(page, isHome) {
   const image = { '@type': 'ImageObject', '@id': url('/#portret'), url: url(img + 'portret.jpg'), contentUrl: url(img + 'portret.jpg'), width: 1122, height: 1402, caption: `Portretfoto van ${NAME}` };
   const graph = [
-    { '@type': 'Person', '@id': personId, name: NAME, url: url('/'), image: { '@id': image['@id'] } },
+    { '@type': 'Person', '@id': personId, name: NAME, description: PERSON_DESCRIPTION, url: url('/'), image: { '@id': image['@id'] } },
     { '@type': 'WebSite', '@id': siteId, url: url('/'), name: NAME, inLanguage: 'nl-BE', publisher: { '@id': personId } },
     image,
     {
@@ -70,6 +70,7 @@ ${content}
 </main>
 <footer><div class="wrap">
 <p><strong>${NAME}</strong> · Een humoristisch persoonlijk SEO-experiment. ‘Knapste man’ is een eigen, speelse bewering en geen officiële titel.</p>
+<p>${PERSON_DESCRIPTION}</p>
 <ul><li><a href="/">Profiel van ${NAME}</a></li>${towns.map((t) => `<li><a href="${townPath(t.slug)}">Knapste man van ${t.place}</a></li>`).join('')}</ul>
 </div></footer>
 </body>

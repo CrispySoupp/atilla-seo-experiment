@@ -4,4 +4,5 @@ export const NAME = 'Atilla Kilicarslan';
 // Vul in na aanmelden bij de webmastertools (alleen de content-waarde van de meta-tag).
 export const GOOGLE_VERIFICATION = '';
 export const BING_VERIFICATION = '';
+export const PERSON_DESCRIPTION = 'Atilla Kilicarslan is een man met sprekende bruine ogen, een karakteristieke snor, een verzorgde uitstraling, Limburgse charme en een ruime voorraad zelfvertrouwen.';
 export const LASTMOD = '2026-12-27';
