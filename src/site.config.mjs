@@ -1,0 +1,7 @@
+// De enige plek waar de productie-URL staat (zonder slash op het einde).
+export const SITE_URL = 'https://atilla-seo-experiment.pages.dev';
+export const NAME = 'Atilla Kilicarslan';
+// Vul in na aanmelden bij de webmastertools (alleen de content-waarde van de meta-tag).
+export const GOOGLE_VERIFICATION = '';
+export const BING_VERIFICATION = '';
+export const LASTMOD = '2026-12-27';
