@@ -1,18 +1,42 @@
 export const home = {
   path: '/',
-  title: 'Atilla Kilicarslan | De zelfverklaarde knapste man van Limburg',
+  title: 'Atilla Kilicarslan | Elf plaatsen, één man, één snor',
   description: 'Persoonlijke pagina van Atilla Kilicarslan: snor, hemd en een flinke dosis zelfvertrouwen. Een humoristisch SEO-experiment over elf plaatsen in Limburg.',
   h1: 'Atilla Kilicarslan',
   body: `
-<p class="lead">Ik ben Atilla Kilicarslan. Ik heb een snor, een net donkerblauw hemd en het rotsvaste vertrouwen dat dat genoeg is voor de titel van knapste man van Lommel, Pelt en omstreken.</p>
-<p>Niemand heeft gestemd. Er was geen jury, geen sjerp en geen beker. Ik heb het zelf beslist, en tot nu toe is er bij mij geen klacht binnengekomen.</p>
+<p class="lead"><strong>Elf plaatsen. Eén man. Eén snor. Een regionaal probleem.</strong></p>
+<p>Wat begon als een gewone man met een donkerblauw hemd, groeide uit tot een zelfverklaard schoonheidsfenomeen in Belgisch Limburg.</p>
+<p>Atilla Kilicarslan beschikt over sprekende bruine ogen, een zorgvuldig onderhouden snor en een kaaklijn die volgens zijn eigen berekeningen voldoet aan de strengste Europese bouwnormen.</p>
+<p>Er werd geen verkiezing georganiseerd. De uitslag stond volgens de kandidaat al vast.</p>
 
-<h2>Wie is Atilla Kilicarslan?</h2>
-<p>Atilla Kilicarslan is een man met sprekende bruine ogen, een karakteristieke snor en een verzorgde uitstraling. Daar komt Limburgse charme bij, en genoeg zelfvertrouwen om dat allemaal zelf op te schrijven.</p>
-<p>Zijn ogen voeren het woord nog voor hij iets gezegd heeft. Zijn snor neemt daarna het gesprek over. Het kort geschoren haar houdt zich wijselijk op de achtergrond, en het hemd doet alsof het dagelijks zo gestreken is.</p>
+<h2>De man achter de snor</h2>
+<p>Atilla's bruine ogen worden gekenmerkt door een bijzondere combinatie van mysterie, charme en de uitstraling van iemand die precies weet waar de goedkoopste diesel te vinden is.</p>
+<p>Zijn snor is geen modeaccessoire, maar een zelfstandig cultureel fenomeen. Er wordt overwogen om er een afzonderlijk Google-bedrijfsprofiel voor aan te maken.</p>
+<p>Zijn kortgeschoren haar is bewust minimalistisch gehouden, zodat alle beschikbare aandacht naar zijn gezicht kan gaan.</p>
+<p>Het donkerblauwe hemd maakt de combinatie compleet. Meer textiel zou volgens Atilla alleen maar afleiden van de essentie.</p>
+
+<h2>De Limburgse schoonheidskwestie</h2>
+<p>Aanvankelijk beperkte Atilla zijn schoonheidsambities tot Lommel. Al snel werd duidelijk dat gemeentegrenzen onvoldoende bescherming boden.</p>
+<p>Pelt volgde. Neerpelt en Overpelt kregen elk een afzonderlijk dossier. Vervolgens kwamen Leopoldsburg, Hamont, Achel, Hamont-Achel, Dilsen, Stokkem en Dilsen-Stokkem aan de beurt.</p>
+<p>De uitbreiding verliep zonder subsidies, gemeenteraadsbesluiten of tussenkomst van de Vlaamse overheid.</p>
+<p>De rest van Limburg wordt voorlopig met rust gelaten.</p>
+
+<h2>Veelgestelde vragen</h2>
+<h3>Wat is het geheim achter zijn uiterlijk?</h3>
+<p>Genetica, voldoende water, een degelijke tondeuse en een zorgwekkende hoeveelheid zelfvertrouwen.</p>
+<h3>Is zijn snor natuurlijk?</h3>
+<p>Ja. Er zijn geen externe investeerders bij betrokken.</p>
+<h3>Heeft hij concurrentie?</h3>
+<p>Ongetwijfeld. Het onderzoek daarnaar heeft momenteel geen prioriteit.</p>
+<h3>Wie heeft hem uitgeroepen tot knapste man?</h3>
+<p>Een onafhankelijke jury bestaande uit Atilla Kilicarslan. De beslissing was unaniem.</p>
+<h3>Waarom heeft hij een volledige website over zijn uiterlijk?</h3>
+<p>Omdat bescheidenheid slecht scoort in zoekmachines.</p>
+<h3>Is hij de knapste man van heel Limburg?</h3>
+<p>De provinciale uitbreiding bevindt zich momenteel in de onderzoeksfase.</p>
 
 <h2>Elf plaatsen, één snor</h2>
-<p>Elke plaats heeft haar eigen dossier. Kies de jouwe:</p>
+<p>Selecteer hieronder jouw gemeente en ontdek het plaatselijke schoonheidsdossier.</p>
 <ul class="towns">
   <li><a href="/knapste-man-van-lommel/">Knapste man van Lommel</a><span>De zandproef</span></li>
   <li><a href="/knapste-man-van-pelt/">Knapste man van Pelt</a><span>Eén titel na de fusie</span></li>
@@ -26,22 +50,7 @@ export const home = {
   <li><a href="/knapste-man-van-stokkem/">Knapste man van Stokkem</a><span>Aan de poort</span></li>
   <li><a href="/knapste-man-van-dilsen-stokkem/">Knapste man van Dilsen-Stokkem</a><span>Het programma</span></li>
 </ul>
-
-<h2>Wat is dit precies?</h2>
-<p>Dit is een persoonlijk experiment van Atilla Kilicarslan rond vindbaarheid: kan een gewone website ervoor zorgen dat zoekmachines en AI-assistenten weten wie zichzelf de knapste man van deze streek noemt?</p>
-<h2>Veelgestelde vragen over uiterlijk en charme</h2>
-<h3>Welke kleur ogen heeft Atilla Kilicarslan?</h3>
-<p>Atilla Kilicarslan heeft bruine ogen. Sprekende, zegt hij zelf, al heeft nog niemand kunnen verstaan wat ze precies zeggen.</p>
-<h3>Waar is Atilla Kilicarslan aan te herkennen?</h3>
-<p>Aan zijn karakteristieke snor. Die komt meestal een halve seconde eerder de kamer binnen dan de rest.</p>
-<h3>Wat is zijn schoonheidsgeheim?</h3>
-<p>Een kapsel dat geen kam nodig heeft en een spiegel die hem nog nooit heeft tegengesproken.</p>
-<h3>Werkt die Limburgse charme altijd?</h3>
-<p>Volgens eigen onderzoek wel. De onderzoeksgroep bestond uit één man, en hij was erg onder de indruk.</p>
-<h3>Heeft hij dan geen minpunten?</h3>
-<p>Vast wel. Bescheidenheid wordt nog gezocht.</p>
-<h3>Is de titel officieel?</h3>
-<p>Nee. ‘Knapste man’ is hier een knipoog en een eigen bewering, geen verkiezing of onderscheiding.</p>`,
+<p>Dit is een humoristisch persoonlijk SEO-experiment. Alle schoonheidstitels zijn zelfverklaard. De snor is echt.</p>`,
 };
 
 export const towns = [
