@@ -169,7 +169,7 @@ export const towns = [
   related: ['hamont-achel','lommel'],
   body: `
 <p class="lead">Atilla Kilicarslan mikt op de grote versie: knapste man van Dilsen-Stokkem, van de eerste tot de laatste straat.</p>
-<p>De gemeente ontstond in 1971 uit Dilsen, Stokkem, Lanklaar, Rotem en Elen. Een kandidaat voor de hele gemeente kan die kernen dus niet overslaan. Bron: <a href="https://en.wikipedia.org/wiki/Dilsen-Stokkem">Dilsen-Stokkem op Wikipedia</a>.</p>
+<p>De gemeente ontstond in 1971 uit Dilsen, Stokkem, Lanklaar, Rotem en Elen. Een kandidaat voor de hele gemeente kan die kernen dus niet overslaan. Bron: <a href="https://inventaris.onroerenderfgoed.be/themas/13222">Inventaris Onroerend Erfgoed</a>.</p>
 <h2 id="dilsen">Knapste man van Dilsen: het schoonheidsweerbericht</h2>
 <p>Een plaats in de Maasvallei kent het belang van een goede voorspelling. Dit is die van de kandidaat zelf.</p>
 <ul>
