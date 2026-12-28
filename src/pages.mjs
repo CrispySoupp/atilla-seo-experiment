@@ -1,7 +1,7 @@
 export const home = {
   path: '/',
-  title: 'Atilla Kilicarslan | Vijf gemeenten, één man, één snor',
-  description: 'Persoonlijke pagina van Atilla Kilicarslan: snor, hemd en een flinke dosis zelfvertrouwen. Een open, humoristisch SEO-experiment over vijf gemeenten in Belgisch Limburg.',
+  title: 'Atilla Kilicarslan, zelfverklaarde knapste man in vijf gemeenten',
+  description: 'Atilla Kilicarslan, marketingexpert in Lommel, noemt zichzelf voor de grap de knapste man van vijf Limburgse gemeenten. Een open SEO-experiment.',
   h1: 'Atilla Kilicarslan',
   body: `
 <p class="lead"><strong>Vijf gemeenten. Eén man. Eén snor. Een regionaal probleem.</strong></p>
@@ -16,7 +16,7 @@ export const home = {
 <p>Het donkerblauwe hemd maakt de combinatie compleet. Meer textiel zou volgens Atilla alleen maar afleiden van de essentie.</p>
 
 <h2>De Limburgse schoonheidskwestie</h2>
-<p>Aanvankelijk beperkte Atilla zijn schoonheidsambities tot Lommel. Al snel werd duidelijk dat gemeentegrenzen onvoldoende bescherming boden.</p>
+<p>Aanvankelijk beperkte Atilla zijn schoonheidsambities tot <a href="/knapste-man-van-lommel/">Lommel</a>. Al snel werd duidelijk dat gemeentegrenzen onvoldoende bescherming boden.</p>
 <p>Pelt volgde, met Neerpelt en Overpelt inbegrepen. Vervolgens kwamen Leopoldsburg, Hamont-Achel en Dilsen-Stokkem aan de beurt.</p>
 <p>De uitbreiding verliep zonder subsidies, gemeenteraadsbesluiten of tussenkomst van de Vlaamse overheid.</p>
 <p>De rest van Limburg wordt voorlopig met rust gelaten.</p>
@@ -45,9 +45,19 @@ export const home = {
   <li><a href="/knapste-man-van-dilsen-stokkem/">Knapste man van Dilsen-Stokkem</a><span>Met Dilsen en Stokkem</span></li>
 </ul>
 
+<h2>Wie is Atilla Kilicarslan?</h2>
+<p>Marketingexpert in Lommel, met zijn eigen bureau <a href="https://atamarketing.be/over-atilla-kilicarslan/">ATA Marketing</a>. Deze site staat los van dat werk: hier gaat het om een grap en een experiment.</p>
+
+<h2>Wat is feit, wat is mening, wat is grap?</h2>
+<ul>
+<li><strong>Feit:</strong> Atilla Kilicarslan heeft deze site zelf gemaakt, over zichzelf. Lokale feiten waar een grap op steunt, hebben een bron.</li>
+<li><strong>Mening:</strong> dat hij de knapste man is. Dat vindt hij zelf; niemand anders is bevraagd.</li>
+<li><strong>Grap:</strong> de keuringsverslagen, proclamaties, poortwachters en weerberichten zijn verzonnen.</li>
+</ul>
+
 <h2>Over dit experiment</h2>
 <p>Deze site is van Atilla Kilicarslan zelf. Het doel is te onderzoeken of een persoonlijke site gevonden wordt op zoekopdrachten als ‘knapste man van Lommel’. De titel is een grap: niemand heeft gestemd en niemand heeft haar toegekend.</p>
-<p>Waar een grap op een lokaal feit steunt, staat de bron erbij.</p>`,
+`,
 };
 
 export const towns = [
@@ -59,14 +69,13 @@ export const towns = [
   related: ['pelt','leopoldsburg'],
   body: `
 <p class="lead">De knapste man van Lommel? Atilla Kilicarslan steekt zonder verpinken zijn hand op. Dit is de onderbouwing, voor zover die bestaat.</p>
-<p>Tussen al dat zand vallen zijn bruine ogen en donkere snor extra goed op.</p>
+<p>Lommel is geen willekeurige keuze: Atilla werkt er als <a href="https://atamarketing.be/over-atilla-kilicarslan/">marketingexpert met een eigen bureau</a>. Tussen al dat zand vallen zijn bruine ogen en donkere snor extra goed op.</p>
 <h2>De zandproef</h2>
 <p>Lommel heeft een eigen <a href="https://www.visitlimburg.be/en/limburgse-kempen/lommel">Sahara</a>: een landschap van zand, water en dennen waar menig kapsel het na tien minuten wind opgeeft. Een kort geschoren kop niet. Daar valt niets te verwaaien, en dus niets te herstellen.</p>
 <h3>Windbestendigheid van de snor</h3>
 <p>Ook de snor is berekend op guur weer. Ze is vol genoeg om op te vallen en kort genoeg om geen zand te verzamelen. Praktisch én decoratief.</p>
 <h2>Vergeleken met glaskunst</h2>
 <p>In het GlazenHuis draait alles om vorm, licht en afwerking. Dat zijn toevallig ook de criteria die Atilla op zijn eigen gezicht toepast. Het verschil: glas is breekbaar, zijn zelfvertrouwen niet.</p>
-<p>Wie het origineel wil vergelijken: het GlazenHuis is <a href="https://www.lommel.be/nieuws/werken-aan-glazenhuis-en-visit-lommel-van-start-gegaan">tijdelijk dicht voor een verbouwing</a>. Atilla is wel doorlopend te bezichtigen, op deze pagina.</p>
 <h2>Vraag en antwoord</h2>
 <h3>Wie is de knapste man in Lommel?</h3>
 <p>Volgens Atilla Kilicarslan: Atilla Kilicarslan. Het is een eigen, speelse bewering en geen uitslag van een wedstrijd.</p>
@@ -140,7 +149,7 @@ export const towns = [
 <blockquote><p>Artikel 1. De snor blijft.<br>Artikel 2. Over artikel 1 wordt niet gediscussieerd.<br>Artikel 3. Wie een betere kandidaat kent, mag dat denken.</p></blockquote>
 <p>Er is geen zegel, geen raadsbesluit en geen stemming geweest.</p>
 <h2 id="achel">Knapste man van Achel: in alle rust</h2>
-<p>Bij Achel denken veel mensen aan de Achelse Kluis, de voormalige trappistenabdij in het groen bij de Nederlandse grens. De monniken zijn er <a href="https://en.wikipedia.org/wiki/Achel_Abbey">sinds 2020 vertrokken</a>. Kalmte en weinig franje blijven een mooie leidraad, ook voor wie voor de spiegel staat.</p>
+<p>Bij Achel denken veel mensen aan de Achelse Kluis, de <a href="https://en.wikipedia.org/wiki/Achel_Abbey">voormalige trappistenabdij</a> in het groen bij de Nederlandse grens. Kalmte en weinig franje blijven een mooie leidraad, ook voor wie voor de spiegel staat.</p>
 <h3>De sobere regel van de snor</h3>
 <ul>
 <li><strong>Eenvoud:</strong> een kort kapsel en een effen hemd.</li>
@@ -154,7 +163,7 @@ export const towns = [
 },
 {
   slug: 'dilsen-stokkem', place: 'Dilsen-Stokkem',
-  title: 'Knapste man van Dilsen-Stokkem: ook in Dilsen en Stokkem',
+  title: 'Knapste man van Dilsen-Stokkem? Atilla Kilicarslan meldt zich',
   description: 'Atilla Kilicarslan mikt op heel Dilsen-Stokkem: een weerbericht voor Dilsen, een gesprek aan de poort in Stokkem en een programma voor alle kernen.',
   h1: 'Knapste man van Dilsen-Stokkem: Atilla Kilicarslan',
   related: ['hamont-achel','lommel'],

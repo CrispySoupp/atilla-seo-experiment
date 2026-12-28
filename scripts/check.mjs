@@ -3,7 +3,7 @@
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE_URL, PERSON_DESCRIPTION } from '../src/site.config.mjs';
+import { SITE_URL, PERSON_FACT } from '../src/site.config.mjs';
 import { towns, redirects } from '../src/pages.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -72,7 +72,9 @@ for (const p of paths) {
   try {
     const graph = JSON.parse(s.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1])['@graph'];
     ok(graph.some((n) => n['@type'] === 'Person' && n['@id'] === `${SITE_URL}/#atilla-kilicarslan`), `${p}: Person-entity fout`);
-    ok(graph.some((n) => n.description === PERSON_DESCRIPTION) && s.includes(`<p>${PERSON_DESCRIPTION}</p>`), `${p}: persoonsbeschrijving niet zichtbaar of niet in JSON-LD`);
+    ok(graph.some((n) => n.description === PERSON_FACT) && s.includes(`<p>${PERSON_FACT}</p>`), `${p}: persoonsbeschrijving niet zichtbaar of niet in JSON-LD`);
+    for (const n of graph.filter((x) => x['@type'] === 'ImageObject')) ok(s.includes(n.url.replace(SITE_URL, '')), `${p}: structured-data-afbeelding staat niet op de pagina`);
+    ok(/<link rel="icon"[^>]*href="\/assets\//.test(s), `${p}: favicon ontbreekt`);
     for (const n of graph.filter((x) => x['@type'] === 'BreadcrumbList')) for (const i of n.itemListElement) ok(paths.some((x) => SITE_URL + x === i.item), `${p}: breadcrumb wijst naar ${i.item}`);
   } catch (e) { errors.push(`${p}: JSON-LD ongeldig (${e.message})`); }
 }
