@@ -22,4 +22,4 @@ Lokaal: `node scripts/build.mjs && node scripts/check.mjs`. Geen dependencies.
 `external-articles/{medium,blogger,substack}.md`. Alleen publiceren na toestemming en pas als productie live is.
 
 ## Kwaliteitscontrole
-`scripts/check.mjs` draait in het buildcommando en in GitHub Actions. Het blokkeert: niet-goedgekeurde gemeentepagina's, te weinig eigen tekst of bronnen, te gelijkaardige pagina's, ontbrekende of dubbele metadata, foute canonicals, noindex in productie, kapotte links en ankers, foute sitemap, robots.txt of redirects. `scripts/test-checks.mjs` bewijst dat de blokkades werken.
+`scripts/check.mjs` draait in het buildcommando en in GitHub Actions. Het blokkeert: niet-goedgekeurde gemeentepagina's, lege of onafgewerkte pagina's (eigen drempels, geen Google-eisen), te gelijkaardige pagina's, ontbrekende of dubbele metadata, foute canonicals, noindex in productie, kapotte links en ankers, foute sitemap, robots.txt of redirects. `scripts/test-checks.mjs` bewijst dat de blokkades werken.

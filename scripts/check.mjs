@@ -14,14 +14,20 @@ const ok = (cond, msg) => { if (!cond) errors.push(msg); };
 const read = (f) => readFileSync(join(dist, f), 'utf8');
 const file = (path) => (path.endsWith('/') ? path + 'index.html' : path).slice(1);
 
-// Beleid. Een pagina toevoegen mag alleen voor een bestaande gemeente uit deze lijst.
-// Deelgemeenten en kernen krijgen een sectie op de gemeentepagina, geen eigen pagina.
-const APPROVED = ['lommel', 'pelt', 'leopoldsburg', 'hamont-achel', 'dilsen-stokkem'];
-const MIN_WORDS = 180;       // eigen woorden in de artikeltekst
-const MIN_SOURCES = 2;       // verschillende externe https-bronnen
-const MAX_SIMILARITY = 0.12; // aandeel gedeelde reeksen van 4 woorden, plaats- en eigennaam weggefilterd
+// Eigen redactioneel beleid, GEEN eisen van Google. Google noemt geen minimum aantal woorden of bronnen.
+// Of lokale inhoud relevant is, kan een script niet beoordelen. Daarom is een nieuwe pagina pas
+// toegestaan na een bewuste beslissing hieronder, met de reden erbij.
+const APPROVED = {
+  'lommel': 'prioriteit; zandproef en glasvergelijking',
+  'pelt': 'gemeente; fusie, muziek (Neerpelt) en keuring (Overpelt)',
+  'leopoldsburg': 'gemeente; inspectie, gekoppeld aan het Kamp van Beverlo',
+  'hamont-achel': 'gemeente; proclamatie, rust en verdeling over twee kernen',
+  'dilsen-stokkem': 'gemeente; weerbericht, poortgesprek en programma voor alle kernen',
+};
+const STUB_WORDS = 100;      // vangt alleen lege of halfafgewerkte pagina's; geen kwaliteitsmaat
+const MAX_SIMILARITY = 0.12; // eigen drempel: gedeelde reeksen van 4 woorden, plaats- en eigennaam weggefilterd
 
-for (const t of towns) ok(APPROVED.includes(t.slug), `${t.slug}: niet goedgekeurd als gemeentepagina (zie APPROVED in scripts/check.mjs)`);
+for (const t of towns) ok(Object.hasOwn(APPROVED, t.slug), `${t.slug}: niet goedgekeurd als gemeentepagina (zie APPROVED in scripts/check.mjs)`);
 const paths = ['/', ...towns.map((t) => `/knapste-man-van-${t.slug}/`)];
 const html = readdirSync(dist, { recursive: true }).filter((f) => f.endsWith('.html'));
 ok(html.length === paths.length + 1, `verwacht ${paths.length} pagina's + 404, gevonden ${html.length}`);
@@ -33,11 +39,7 @@ const words = (body) => body.replace(/<[^>]+>/g, ' ').toLowerCase()
   .match(/\p{L}+|\d+/gu) ?? [];
 const shingles = (w) => new Set(w.slice(3).map((_, i) => w.slice(i, i + 4).join(' ')));
 const data = towns.map((t) => ({ t, w: words(t.body), s: shingles(words(t.body)) }));
-for (const { t, w } of data) {
-  ok(w.length >= MIN_WORDS, `${t.slug}: te weinig eigen inhoud (${w.length} woorden, minimaal ${MIN_WORDS})`);
-  const sources = new Set([...t.body.matchAll(/href="(https:\/\/[^"]+)"/g)].map((m) => m[1]).filter((u) => !u.startsWith(SITE_URL)));
-  ok(sources.size >= MIN_SOURCES, `${t.slug}: te weinig controleerbare bronnen (${sources.size}, minimaal ${MIN_SOURCES})`);
-}
+for (const { t, w } of data) ok(w.length >= STUB_WORDS, `${t.slug}: pagina is leeg of onafgewerkt (${w.length} woorden)`);
 let highest = 0;
 for (let i = 0; i < data.length; i++) for (let j = i + 1; j < data.length; j++) {
   const [a, b] = [data[i], data[j]];

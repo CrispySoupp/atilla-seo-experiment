@@ -18,7 +18,7 @@ const cases = [
   ['kopie met alleen een andere plaatsnaam', addPage('genk', 'Genk'), /te gelijkaardig/],
   ['dubbele title', (s) => s.replace(/title: 'Knapste man van Leopoldsburg[^']*'/, "title: 'Knapste man van Lommel? Atilla Kilicarslan doet de zandproef'"), /dubbele title/],
   ['ontbrekende description', (s) => s.replace(/description: 'Wie is de knapste man van Lommel[^']*'/, "description: ''"), /geen description/],
-  ['bronnen verwijderd', (s) => s.replaceAll('https://www.leopoldsburg.be', '/').replaceAll('https://www.visitleopoldsburg.be', '/'), /te weinig controleerbare bronnen/],
+  ['onafgewerkte pagina', (s) => s.replace(/(slug: 'leopoldsburg'[\s\S]*?body: `)[\s\S]*?(`,\n\})/, '$1<p>Volgt.</p>$2'), /leeg of onafgewerkt/],
   ['kapot anker', (s) => s.replace('id="neerpelt"', 'id="weg"'), /anker ontbreekt/],
 ];
 

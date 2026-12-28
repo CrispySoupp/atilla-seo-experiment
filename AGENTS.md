@@ -1,6 +1,6 @@
 # Regels voor agents
 - Zes inhoudelijke pagina's: `/` en vijf gemeenten. Deelgemeenten en kernen krijgen een sectie op de gemeentepagina, nooit een eigen pagina.
-- Nieuwe gemeentepagina: alleen met eigen, controleerbare lokale inhoud en na toevoeging aan `APPROVED` in `scripts/check.mjs`. Verlaag de drempels niet om een pagina door te laten.
+- Lokale feiten alleen als de grap ze nodig heeft, nooit om een pagina unieker of langer te maken. Nieuwe gemeentepagina: alleen met een eigen, relevante invalshoek en na toevoeging aan `APPROVED` in `scripts/check.mjs`. Verlaag de drempels niet om een pagina door te laten.
 - Geen massale externe artikelen of zoekterm als linktekst.
 - Tekst staat in `src/pages.mjs`, layout in `scripts/build.mjs`, stijl in `src/styles.css`, URL in `src/site.config.mjs`.
 - Verzin niets: geen verkiezingen, prijzen, ratings, persoonlijke banden of biografische feiten.

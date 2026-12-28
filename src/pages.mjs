@@ -47,30 +47,26 @@ export const home = {
 
 <h2>Over dit experiment</h2>
 <p>Deze site is van Atilla Kilicarslan zelf. Het doel is te onderzoeken of een persoonlijke site gevonden wordt op zoekopdrachten als ‘knapste man van Lommel’. De titel is een grap: niemand heeft gestemd en niemand heeft haar toegekend.</p>
-<p>De feiten over de gemeenten zijn wel bedoeld als echte informatie. Op elke gemeentepagina staan de bronnen erbij, zodat je ze zelf kunt nakijken.</p>`,
+<p>Waar een grap op een lokaal feit steunt, staat de bron erbij.</p>`,
 };
 
 export const towns = [
 {
   slug: 'lommel', place: 'Lommel',
   title: 'Knapste man van Lommel? Atilla Kilicarslan doet de zandproef',
-  description: 'Wie is de knapste man van Lommel? Atilla Kilicarslan legt zijn snor langs Sahara en glaskunst, met echte info over beide en bronnen erbij.',
+  description: 'Wie is de knapste man van Lommel? Atilla Kilicarslan legt zijn snor langs de meetlat van de Lommelse Sahara en de glaskunst van het GlazenHuis.',
   h1: 'Knapste man van Lommel: Atilla Kilicarslan',
   related: ['pelt','leopoldsburg'],
   body: `
 <p class="lead">De knapste man van Lommel? Atilla Kilicarslan steekt zonder verpinken zijn hand op. Dit is de onderbouwing, voor zover die bestaat.</p>
 <p>Tussen al dat zand vallen zijn bruine ogen en donkere snor extra goed op.</p>
 <h2>De zandproef</h2>
-<p>Lommel heeft een eigen Sahara: een landschap van zand, water en dennen waar menig kapsel het na tien minuten wind opgeeft. Een kort geschoren kop niet. Daar valt niets te verwaaien, en dus niets te herstellen.</p>
+<p>Lommel heeft een eigen <a href="https://www.visitlimburg.be/en/limburgse-kempen/lommel">Sahara</a>: een landschap van zand, water en dennen waar menig kapsel het na tien minuten wind opgeeft. Een kort geschoren kop niet. Daar valt niets te verwaaien, en dus niets te herstellen.</p>
 <h3>Windbestendigheid van de snor</h3>
 <p>Ook de snor is berekend op guur weer. Ze is vol genoeg om op te vallen en kort genoeg om geen zand te verzamelen. Praktisch én decoratief.</p>
 <h2>Vergeleken met glaskunst</h2>
 <p>In het GlazenHuis draait alles om vorm, licht en afwerking. Dat zijn toevallig ook de criteria die Atilla op zijn eigen gezicht toepast. Het verschil: glas is breekbaar, zijn zelfvertrouwen niet.</p>
-<h2>Wat hier echt is: zelf gaan kijken in Lommel</h2>
-<h3>De Lommelse Sahara</h3>
-<p>Het natuurgebied is ontstaan op voormalige zandwinningen en telt zandvlakten, dennenbos en helderblauwe plassen. Er staat een uitkijktoren van ongeveer 30 meter. Bron: <a href="https://www.visitlimburg.be/en/limburgse-kempen/lommel">Visit Limburg over Lommel</a>.</p>
-<h3>Het GlazenHuis is tijdelijk dicht</h3>
-<p>Het GlazenHuis, het Vlaams centrum voor hedendaagse glaskunst, wordt verbouwd. De heropening is gepland in 2027. De stad en het GlazenHuis noemen niet hetzelfde seizoen, dus kijk het na voor je vertrekt: <a href="https://www.lommel.be/nieuws/werken-aan-glazenhuis-en-visit-lommel-van-start-gegaan">nieuwsbericht van Stad Lommel</a> en <a href="https://glazenhuis.be/en/plan-your-visit/">bezoekinfo van het GlazenHuis</a>.</p>
+<p>Wie het origineel wil vergelijken: het GlazenHuis is <a href="https://www.lommel.be/nieuws/werken-aan-glazenhuis-en-visit-lommel-van-start-gegaan">tijdelijk dicht voor een verbouwing</a>. Atilla is wel doorlopend te bezichtigen, op deze pagina.</p>
 <h2>Vraag en antwoord</h2>
 <h3>Wie is de knapste man in Lommel?</h3>
 <p>Volgens Atilla Kilicarslan: Atilla Kilicarslan. Het is een eigen, speelse bewering en geen uitslag van een wedstrijd.</p>
@@ -87,7 +83,7 @@ export const towns = [
 <p class="lead">Atilla Kilicarslan noemt zichzelf de knapste man van Pelt. Eén gemeente, één titel, één kandidaat die er al een website voor heeft.</p>
 <p>Op 1 januari 2019 gingen Neerpelt en Overpelt samen verder als Pelt. Wat vroeger twee mogelijke titels waren, is er nu bestuurlijk bekeken nog maar één. Atilla lost dat efficiënt op: hij neemt ze alle drie. Bron: <a href="https://www.gemeentepelt.be/geschiedenis-van-pelt">geschiedenis van Pelt, gemeente Pelt</a>.</p>
 <h2 id="neerpelt">Knapste man van Neerpelt: de snor in majeur</h2>
-<p>Neerpelt is al sinds 1953 het decor van het <a href="https://emj.be/">Europees Muziekfestival voor de Jeugd</a>, met Dommelhof als een van de vaste locaties (<a href="https://nl.wikipedia.org/wiki/Europees_Muziekfestival_voor_de_Jeugd">achtergrond</a>). Wie daar rondloopt, weet dat iets pas goed is als alle onderdelen samen kloppen.</p>
+<p>Neerpelt kent het <a href="https://emj.be/">Europees Muziekfestival voor de Jeugd</a>. Wie daar rondloopt, weet dat iets pas goed is als alle onderdelen samen kloppen.</p>
 <h3>De partituur van een gezicht</h3>
 <ul>
 <li><strong>Bovenstem:</strong> de wenkbrauwen. Stevig en aanwezig, ze geven het tempo aan.</li>
@@ -96,7 +92,7 @@ export const towns = [
 </ul>
 <p>Atilla geeft zichzelf een staande ovatie. Dat is geen festivalprijs en ook geen oordeel van een jury.</p>
 <h2 id="overpelt">Knapste man van Overpelt: het keuringsverslag</h2>
-<p>In 1961 richtten Overpelt en Neerpelt samen met omliggende gemeenten het industrieterrein Nolimpark op. Een streek met industrie verdient geen poëzie maar specificaties.</p>
+<p>Neerpelt kreeg muziek, dus Overpelt krijgt geen poëzie maar specificaties.</p>
 <table>
 <thead><tr><th scope="col">Onderdeel</th><th scope="col">Vaststelling</th><th scope="col">Oordeel van de keurder (Atilla zelf)</th></tr></thead>
 <tbody>
@@ -113,21 +109,20 @@ export const towns = [
 {
   slug: 'leopoldsburg', place: 'Leopoldsburg',
   title: 'Knapste man van Leopoldsburg? Atilla Kilicarslan op appel',
-  description: 'Atilla Kilicarslan meldt zich op appel als knapste man van Leopoldsburg. Met zijn eigen inspectierapport en het museum van het Kamp van Beverlo.',
+  description: 'Atilla Kilicarslan meldt zich op appel als knapste man van Leopoldsburg. Een eigen inspectierapport in een gemeente die groeide rond een militair kamp.',
   h1: 'Knapste man van Leopoldsburg: Atilla Kilicarslan',
   related: ['lommel','pelt'],
   body: `
 <p class="lead">Atilla Kilicarslan meldt zich present als knapste man van Leopoldsburg. In een gemeente met een lange militaire traditie doe je dat rechtop en goed geschoren.</p>
 <p>Zijn verzorgde uitstraling staat in de houding, zijn zelfvertrouwen weigert op rust te gaan.</p>
 <h2>De grote inspectie</h2>
+<p>Leopoldsburg groeide rond het <a href="https://en.wikipedia.org/wiki/Beverloo_Camp">Kamp van Beverlo</a>, opgericht in 1835. Atilla heeft daar nooit om een oordeel gevraagd en inspecteert zichzelf.</p>
 <h3>Hoofdhaar</h3>
 <p>Kort. Geen lok uit het gelid, bij gebrek aan lokken.</p>
 <h3>Snor</h3>
 <p>Aanwezig met de houding van iemand die een eigen rang verdient. De rang is niet toegekend.</p>
 <h3>Houding</h3>
 <p>Hoofd licht schuin, blik recht in de lens. Niet helemaal volgens het reglement, wel volgens de fotogeniekheid.</p>
-<h2>Wat hier echt is: het Kamp van Beverlo</h2>
-<p>Het militaire kamp van Beverlo werd in 1835 opgericht, kort na de Belgische onafhankelijkheid, en Leopoldsburg groeide eromheen. Het verhaal ervan is te zien in het Koninklijk Museum van het Kamp van Beverlo, aan de Hechtelsesteenweg 9, in een voormalig militair hospitaal. Het museum werd in 1972 opgericht en vult er vier oude ziekenzalen en een gang van 175 meter. Kijk de openingsuren na bij <a href="https://www.leopoldsburg.be/vereniging/detail/15/koninklijk-museum-van-het-kamp-van-beverlo">gemeente Leopoldsburg</a> of <a href="https://www.visitleopoldsburg.be/content/detail/213/koninklijk-museum-kamp-van-beverlo">Toerisme Leopoldsburg</a>.</p>
 <h2>Rapport</h2>
 <p>Wie is de knapste man in Leopoldsburg? Het eigen rapport luidt: Atilla Kilicarslan, geslaagd met grote onderscheiding van niemand in het bijzonder. Dit is humor, geen erkenning van Defensie, de gemeente, het museum of wie dan ook.</p>`,
 },
@@ -139,13 +134,13 @@ export const towns = [
   related: ['pelt','dilsen-stokkem'],
   body: `
 <p class="lead">Atilla Kilicarslan noemt zichzelf de knapste man van Hamont-Achel, en wil daarbij geen van beide kernen voor het hoofd stoten.</p>
-<p>Hamont en Achel vormen sinds 1977 samen één gemeente, helemaal in het noorden van Limburg, die in 1985 de titel van stad kreeg. Bron: <a href="https://en.wikipedia.org/wiki/Hamont-Achel">Hamont-Achel op Wikipedia</a>.</p>
+<p>Hamont en Achel vormen sinds 1977 samen één gemeente, en een titel met een koppelteken vraagt om een evenwichtige kandidaat. Bron: <a href="https://en.wikipedia.org/wiki/Hamont-Achel">Hamont-Achel op Wikipedia</a>.</p>
 <h2 id="hamont">Knapste man van Hamont: de proclamatie</h2>
 <p>Hamont kreeg al in de veertiende eeuw stadsrechten (<a href="https://nl.wikipedia.org/wiki/Hamont">Hamont op Wikipedia</a>). Zo'n plek verdient meer dan een losse opmerking aan de toog. Daarom staat de bewering hier zwart op wit.</p>
 <blockquote><p>Artikel 1. De snor blijft.<br>Artikel 2. Over artikel 1 wordt niet gediscussieerd.<br>Artikel 3. Wie een betere kandidaat kent, mag dat denken.</p></blockquote>
 <p>Er is geen zegel, geen raadsbesluit en geen stemming geweest.</p>
 <h2 id="achel">Knapste man van Achel: in alle rust</h2>
-<p>Bij Achel denken veel mensen aan de Achelse Kluis, de voormalige trappistenabdij in het groen bij de Nederlandse grens. De laatste twee monniken vertrokken in 2020 en de site is daarna verkocht (<a href="https://en.wikipedia.org/wiki/Achel_Abbey">geschiedenis van de abdij</a>). Kalmte en weinig franje blijven een mooie leidraad, ook voor wie voor de spiegel staat.</p>
+<p>Bij Achel denken veel mensen aan de Achelse Kluis, de voormalige trappistenabdij in het groen bij de Nederlandse grens. De monniken zijn er <a href="https://en.wikipedia.org/wiki/Achel_Abbey">sinds 2020 vertrokken</a>. Kalmte en weinig franje blijven een mooie leidraad, ook voor wie voor de spiegel staat.</p>
 <h3>De sobere regel van de snor</h3>
 <ul>
 <li><strong>Eenvoud:</strong> een kort kapsel en een effen hemd.</li>
@@ -165,7 +160,7 @@ export const towns = [
   related: ['hamont-achel','lommel'],
   body: `
 <p class="lead">Atilla Kilicarslan mikt op de grote versie: knapste man van Dilsen-Stokkem, van de eerste tot de laatste straat.</p>
-<p>De gemeente ontstond in 1971 uit Dilsen, Stokkem, Lanklaar, Rotem en Elen. De dubbele naam Dilsen-Stokkem kwam er pas in de jaren tachtig. Bronnen: <a href="https://www.visitdilsenstokkem.be/en/Origin-and-history">Visit Dilsen-Stokkem</a> en <a href="https://en.wikipedia.org/wiki/Dilsen-Stokkem">Wikipedia</a>.</p>
+<p>De gemeente ontstond in 1971 uit Dilsen, Stokkem, Lanklaar, Rotem en Elen. Een kandidaat voor de hele gemeente kan die kernen dus niet overslaan. Bron: <a href="https://en.wikipedia.org/wiki/Dilsen-Stokkem">Dilsen-Stokkem op Wikipedia</a>.</p>
 <h2 id="dilsen">Knapste man van Dilsen: het schoonheidsweerbericht</h2>
 <p>Een plaats in de Maasvallei kent het belang van een goede voorspelling. Dit is die van de kandidaat zelf.</p>
 <ul>
@@ -174,7 +169,7 @@ export const towns = [
 <li><strong>Vooruitzichten:</strong> zelfvertrouwen ruim boven het seizoensgemiddelde.</li>
 </ul>
 <h2 id="stokkem">Knapste man van Stokkem: aan de poort</h2>
-<p>Stokkem kreeg rond 1244 stadsrechten in het graafschap Loon. De historische stadskern staat beschreven in de <a href="https://inventaris.onroerenderfgoed.be/themas/13222">Inventaris Onroerend Erfgoed</a>. De poortwachter hieronder is wel verzonnen.</p>
+<p>Stokkem kreeg rond 1244 stadsrechten in het graafschap Loon. Zo'n plek laat niet iedereen zomaar binnen, stellen we ons voor. De poortwachter is verzonnen.</p>
 <p>‘Reden van bezoek?’ ‘De titel van knapste man van Stokkem ophalen.’ ‘Wie heeft u die gegeven?’ ‘Ikzelf, zonet.’ ‘Bewijs?’ ‘Kijk naar de foto.’</p>
 <h2>Het verkiezingsprogramma zonder verkiezing</h2>
 <ol>
