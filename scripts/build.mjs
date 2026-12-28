@@ -1,8 +1,9 @@
+import { createHash } from 'node:crypto';
 import { mkdirSync, writeFileSync, readFileSync, rmSync, cpSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE_URL, NAME, GOOGLE_VERIFICATION, BING_VERIFICATION, LASTMOD, PERSON_DESCRIPTION } from '../src/site.config.mjs';
-import { home, towns } from '../src/pages.mjs';
+import { SITE_URL, NAME, GOOGLE_VERIFICATION, BING_VERIFICATION, PERSON_DESCRIPTION } from '../src/site.config.mjs';
+import { home, towns, redirects } from '../src/pages.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const dist = join(root, 'dist');
@@ -104,11 +105,32 @@ for (const t of towns) {
 write('404.html', layout({ title: `Pagina niet gevonden | ${NAME}`, description: 'Deze pagina bestaat niet.', noindex: true, content: `<h1>Pagina niet gevonden</h1><p>Zelfs de knapste man raakt weleens de weg kwijt. <a href="/">Ga terug naar de homepage van ${NAME}</a>.</p>` }));
 
 const paths = ['/', ...towns.map((t) => townPath(t.slug))];
+// lastmod per pagina: verandert alleen als de inhoud van die pagina verandert.
+// Lokaal wordt src/lastmod.json bijgewerkt; op Cloudflare en in CI moet het bestand al kloppen.
+const lastmodFile = join(root, 'src/lastmod.json');
+const lastmod = JSON.parse(readFileSync(lastmodFile, 'utf8'));
+const next = {};
+for (const page of [{ ...home, path: '/' }, ...towns.map((t) => ({ ...t, path: townPath(t.slug) }))]) {
+  const hash = createHash('sha256').update([page.title, page.description, page.h1, page.body].join('\n')).digest('hex').slice(0, 16);
+  next[page.path] = lastmod[page.path]?.hash === hash ? lastmod[page.path] : { hash, date: new Date().toISOString().slice(0, 10) };
+}
+if (JSON.stringify(next) !== JSON.stringify(lastmod)) {
+  if (process.env.CF_PAGES || process.env.CI) {
+    console.error('src/lastmod.json is verouderd: draai lokaal node scripts/build.mjs en commit het bestand.');
+    process.exit(1);
+  }
+  writeFileSync(lastmodFile, JSON.stringify(next, null, 2) + '\n');
+}
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${paths.map((p) => `  <url><loc>${url(p)}</loc><lastmod>${LASTMOD}</lastmod></url>`).join('\n')}
+${paths.map((p) => `  <url><loc>${url(p)}</loc><lastmod>${next[p].date}</lastmod></url>`).join('\n')}
 </urlset>
 `);
+// Permanente redirects voor samengevoegde pagina's (met en zonder slash).
+write('_redirects', Object.entries(redirects).flatMap(([from, to]) => {
+  const target = `${townPath(to)}#${from}`;
+  return [`${townPath(from)} ${target} 301`, `${townPath(from).slice(0, -1)} ${target} 301`];
+}).join('\n') + '\n');
 // Ook previews blijven crawlbaar, zodat crawlers de noindex kunnen lezen.
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${url('/sitemap.xml')}\n`);
 const host = new URL(SITE_URL).host;

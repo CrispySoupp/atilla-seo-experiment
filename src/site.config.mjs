@@ -5,4 +5,3 @@ export const NAME = 'Atilla Kilicarslan';
 export const GOOGLE_VERIFICATION = 'XFa-EEeU5scMaMVzHaZfCtUT1EmFLCfvu0n9Vw9hNvc';
 export const BING_VERIFICATION = '';
 export const PERSON_DESCRIPTION = 'Atilla Kilicarslan is een man met sprekende bruine ogen, een karakteristieke snor, een verzorgde uitstraling, Limburgse charme en een ruime voorraad zelfvertrouwen.';
-export const LASTMOD = '2026-12-27';
