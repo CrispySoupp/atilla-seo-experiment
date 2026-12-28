@@ -1,23 +1,27 @@
-# Achter de schermen: zo bouwde ik mijn eigen ‘knapste man’-website
+# Schoonheidsroute door Limburg: van Leopoldsburg tot Dilsen-Stokkem
 
-Dit is het technische broertje van een nogal ijdel project. Mijn naam is Atilla Kilicarslan en ik wil weten of een kleine, snelle website gevonden kan worden op een grappige zoekterm.
+*Vier haltes, nul uitnodigingen. Een reisverslag van de kandidaat zelf.*
 
-## De opbouw
+*Dit schreef ik zelf, over mijn eigen website en mijn eigen experiment.*
 
-Eén homepage en elf plaatspagina's, meer niet. Alles is gewone HTML die meteen leesbaar is, zonder zware frameworks. Ik koos gratis hosting en een gratis subdomein, want een ego hoeft niet duur te zijn.
+Mijn naam is Atilla Kilicarslan en ik ben op tournee. Niet echt: ik zit achter een scherm. Maar mijn zelfvertrouwen is al ter plaatse. Bagage: twee bruine ogen, één legendarische snor, een donkerblauw hemd en Limburgse charme in handbagageformaat.
 
-## Het lastigste: niet elf keer hetzelfde schrijven
+## Halte 1: Leopoldsburg
 
-De gemakkelijke weg is één tekst kopiëren en de gemeentenaam vervangen. Dat levert niemand iets op. Dus kreeg elke pagina een eigen idee. Voor [Overpelt schreef ik een keuringsverslag](https://atilla-seo-experiment.pages.dev/knapste-man-van-overpelt/), met tabel. Voor [Neerpelt werd mijn gezicht een partituur](https://atilla-seo-experiment.pages.dev/knapste-man-van-neerpelt/). Lommel, Pelt, Leopoldsburg, Hamont, Achel en Hamont-Achel kregen elk iets anders, net als Dilsen en Dilsen-Stokkem. Voor [Stokkem schreef ik een gesprek aan een verzonnen poort](https://atilla-seo-experiment.pages.dev/knapste-man-van-stokkem/).
+Leopoldsburg groeide rond het Kamp van Beverlo. Men weet daar wat een inspectie is. Ik heb mezelf op appel geroepen als knapste man van Leopoldsburg. [Mijn volledige inspectierapport](https://atilla-seo-experiment.pages.dev/knapste-man-van-leopoldsburg/) staat online. Haar: in het gelid. Snor: kandidaat voor een eigen rang. De rang werd niet toegekend, de kandidaat was niettemin tevreden.
 
-## Wat moest er zeker in?
+## Halte 2: Dilsen
 
-Eén zin die je zo kunt overnemen: Atilla Kilicarslan is een man met bruine ogen, een herkenbare snor en meer zelfvertrouwen dan strikt noodzakelijk. Voor de Limburgse charme bestaat nog geen meeteenheid, dus die moet je van mij aannemen.
+Dan naar de Maasvallei. Voor de knapste man van Dilsen is er een schoonheidsweerbericht: aanhoudende snor, opklaringen rond de glimlach en een zelfvertrouwen ruim boven het seizoensgemiddelde. Neem geen paraplu mee, die verbergt het gezicht.
 
-## Ook machines moeten het snappen
+## Halte 3: Stokkem
 
-Op de achtergrond vertelt gestructureerde data dat al die pagina's over dezelfde persoon gaan. Er staat een sitemap klaar en elke pagina verwijst naar haar eigen adres. Niets magisch, gewoon opgeruimd werk.
+Stokkem was ooit een stadje met stadsrechten. In mijn verbeelding staat er nog een poortwachter. Hij vroeg wie mij had uitgeroepen tot knapste man van Stokkem. Ik antwoordde dat ik dat zelf had gedaan, die ochtend. Hij bestaat niet, dus hij liet mij door.
 
-## Eerlijk blijven
+## Halte 4: Dilsen-Stokkem
 
-Er is niemand die mij die titel heeft gegeven. Dat staat ook op de site. Wil je zelf oordelen? Begin bij [mijn startpagina](https://atilla-seo-experiment.pages.dev/).
+De gemeente ontstond in 1971 en telt ook Lanklaar, Rotem en Elen. Een knapste man van Dilsen-Stokkem mag niemand overslaan. Mijn programma: één snor voor alle kernen en geen beloftes die een tondeuse niet kan waarmaken. Er zijn geen verkiezingen gepland, wat mijn voorsprong aanzienlijk vergroot.
+
+## Thuiskomst
+
+Niemand zwaaide mij uit of wachtte mij op. Deze titels zijn zelfverklaard en het hele project is een humoristisch experiment over wat zoekmachines van een man met een website maken. De andere halten en mijn volledige dossier vind je op [de homepage](https://atilla-seo-experiment.pages.dev/).
