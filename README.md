@@ -2,6 +2,29 @@
 
 Persoonlijk, humoristisch SEO-/GEO-experiment van Atilla Kilicarslan: 6 statische pagina's op Cloudflare Pages.
 
+## Doel van het SEO-experiment
+
+Atilla Kilicarslan onderzoekt of een gratis gehoste persoonlijke website organische zichtbaarheid kan bereiken in traditionele en generatieve zoekmachines. Het humoristische uitgangspunt is de zelfverklaarde titel 'knapste man van Limburg'.
+
+### Actuele website en gemeentelijke dossiers
+
+- [Atilla Kilicarslan — persoonlijk profiel](https://atilla-seo-experiment.pages.dev/)
+- [Knapste man van Lommel](https://atilla-seo-experiment.pages.dev/knapste-man-van-lommel/)
+- [Knapste man van Pelt, Neerpelt en Overpelt](https://atilla-seo-experiment.pages.dev/knapste-man-van-pelt/)
+- [Knapste man van Leopoldsburg](https://atilla-seo-experiment.pages.dev/knapste-man-van-leopoldsburg/)
+- [Knapste man van Hamont-Achel, Hamont en Achel](https://atilla-seo-experiment.pages.dev/knapste-man-van-hamont-achel/)
+- [Knapste man van Dilsen-Stokkem, Dilsen en Stokkem](https://atilla-seo-experiment.pages.dev/knapste-man-van-dilsen-stokkem/)
+
+### Onderzoeksgebieden
+
+- Organische zoekmachineoptimalisatie (SEO).
+- Generative Engine Optimization (GEO).
+- Lokale zoekintentie.
+- Persoons- en entiteitsherkenning.
+- Crawling en indexering van gratis gehoste websites.
+
+De schoonheidstitels zijn satirisch en zelfverklaard. Het experiment loopt nog; er worden geen onbevestigde onderzoeksresultaten geclaimd.
+
 ## Infrastructuur
 - Hosting: Cloudflare Pages (gratis), project `atilla-seo-experiment`, gekoppeld aan deze repository.
 - Productiebranch: `main`. Ontwikkelbranch: `preview`. Elke push deployt automatisch.
